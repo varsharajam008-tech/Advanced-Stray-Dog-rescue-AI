@@ -1,0 +1,5 @@
+id,timestamp,location_name,lat,lon,condition,confidence,breed_guess,reporter_name,reporter_phone,status,volunteer,notes
+RPT001,2026-04-06 09:12,"Jubilee Hills, Hyderabad",17.4325,78.4051,Injured,91,Indian Pariah,Ravi Kumar,9876543210,Volunteer Assigned,Street Cause Team A,Limping on left leg
+RPT002,2026-04-07 14:45,"Banjara Hills, Hyderabad",17.4156,78.4483,Sick,84,Mixed Breed,Priya S,9845012345,Rescued,Street Cause Team B,Mange infection suspected
+RPT003,2026-04-07 18:30,"Madhapur, Hyderabad",17.4489,78.3905,Healthy,78,Labrador Mix,Anon,,Reported,,"Friendly stray, no visible injury"
+RPT004,2026-04-08 08:00,"Gachibowli, Hyderabad",17.4401,78.3489,Injured,95,Indian Pariah,Sai T,8801234567,Treatment Completed,Dr. Meena Vet Clinic,Fracture treated successfully
